@@ -1,0 +1,1 @@
+A `tick` is a unit of time that we have defined to be equivalent to the time that it takes for the `void loop()` code to run once. Tick times may be variable or static depending on the phase of flight.
