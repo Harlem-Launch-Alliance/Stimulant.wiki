@@ -1,0 +1,2 @@
+## Apogee
+Apogee is the point of flight in which the rocket is at its highest altitude. At the moment of apogee, vertical velocity will be `0 m/s`. For our flights we will be attempting to deploy a parachute at apogee.
